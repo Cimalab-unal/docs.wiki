@@ -30,7 +30,7 @@ Numero de escalas:
 
 'Solidity':
 
-'MassDisplacement':|alt=octocat]]
+'MassDisplacement': se definine como la diferencia del centroide de la region y el centroide dezplazado por la región normalizado por el diametro
 [[https://www.mathworks.com/help/examples/images/win64/MeasureGrayscaleRegionsExample_03.png|alt=octocat]]
 'BoundarySaliency':
 Se define como la diferencia entre el borde externo e interno de la region bajo analisis.
