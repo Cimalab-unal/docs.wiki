@@ -46,6 +46,8 @@ Una vez se tiene una mascara binaria de la detección se puede dibujar sobre la 
 
 **figure;imshow(imoverlay(im,boundarymask(M)),[])**
 
+siendo M las mascara e im la imágen RGB
+
 
 # Datasets
 100 H&E imageges of colorectal adenocarcinoma, annotated nuclei (epithelial, inflammatory, fibroblast, and miscellaneou):
