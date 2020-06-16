@@ -46,11 +46,13 @@ Una vez se tiene una mascara binaria de la detección se puede dibujar sobre la 
 
 **figure;imshow(imoverlay(im,boundarymask(M)),[])**
 
+siendo M las mascara e im la imágen RGB
+
 ![Boundaries Nuclei](https://github.com/ykcir/CodesInternship/blob/master/Screenshot%20from%202020-06-16%2014-15-09.png)
 
 
 
-siendo M las mascara e im la imágen RGB
+
 
 
 # Datasets
